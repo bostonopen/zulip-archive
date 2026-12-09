@@ -2,7 +2,7 @@
     "streams": {
         "boston": {
             "id": 406743,
-            "latest_id": 647721150,
+            "latest_id": 648525254,
             "topic_data": {
                 "2023-10 meetup": {
                     "latest_date": 1697419806,
@@ -161,8 +161,8 @@
                     "size": 18
                 },
                 "2027-01 meetup": {
-                    "latest_date": 1796646201,
-                    "size": 1
+                    "latest_date": 1796826739,
+                    "size": 2
                 },
                 "AI and open source": {
                     "latest_date": 1771391504,
@@ -599,5 +599,5 @@
             }
         }
     },
-    "time": 1796797478.8371916
+    "time": 1796853685.0298586
 }
