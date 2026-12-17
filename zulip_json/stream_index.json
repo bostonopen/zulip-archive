@@ -2,7 +2,7 @@
     "streams": {
         "boston": {
             "id": 406743,
-            "latest_id": 650160790,
+            "latest_id": 650901809,
             "topic_data": {
                 "2023-10 meetup": {
                     "latest_date": 1697419806,
@@ -525,8 +525,8 @@
                     "size": 1
                 },
                 "fun": {
-                    "latest_date": 1795377750,
-                    "size": 61
+                    "latest_date": 1797461816,
+                    "size": 62
                 },
                 "gear": {
                     "latest_date": 1748561516,
@@ -599,5 +599,5 @@
             }
         }
     },
-    "time": 1797461597.9112315
+    "time": 1797476389.4532006
 }
